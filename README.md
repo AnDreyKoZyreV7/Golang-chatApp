@@ -1,0 +1,1 @@
+Golang app Начало работы git status 
